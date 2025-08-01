@@ -1,0 +1,26 @@
+.TodoEditor{
+  .editor_wrapper{
+      h4{font-size: 18px;margin-bottom: 7px;}
+    display: flex;gap: 10px; 
+    margin-top: 20px;
+    input{
+      flex: 1;
+      box-sizing: border-box;
+      border-radius: 5px;
+      padding: 15px;
+      border: 1px solid rgb(220,220,220);
+      &:focus{
+        outline: none;border-color:#1f93ff;
+      }
+    }
+    button{
+      cursor: pointer; width: 80px; border: none;
+      background-color: #1f93ff;color: #fff;
+      transition: 0.5s;
+      border-radius: 5px;
+      &:hover{
+        border: 1px solid #1f93ff; background-color: #fff;color: #333;
+      }
+    }
+  }
+}
